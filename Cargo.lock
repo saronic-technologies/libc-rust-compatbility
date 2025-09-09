@@ -9,7 +9,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "6a82ae493e598baaea5209805c49bbf2ea7de956d50d7da0da1164f9c6d28543"
 
 [[package]]
-name = "libc-rust-compatibility"
+name = "libc_rust_compatibility"
 version = "0.0.2"
 dependencies = [
  "libc",

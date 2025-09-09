@@ -1,5 +1,5 @@
 [package]
-name = "libc-rust-compatibility"
+name = "libc_rust_compatibility"
 version = "0.0.2"
 edition = "2021"
 rust-version = "1.70"
